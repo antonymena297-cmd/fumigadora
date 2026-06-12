@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fumigadora y Plagas Solís | Control de Plagas en Costa Rica</title>
+<meta name="description" content="Servicio profesional de fumigación en Costa Rica. Eliminamos cucarachas, termitas, ratas, hormigas y más. Atención rápida y resultados garantizados.">
+<meta name="keywords" content="fumigación, control de plagas, Costa Rica, cucarachas, termitas, ratas, hormigas, ácaros">
+<meta name="author" content="Fumigadora y Plagas Solís">
+<meta property="og:title" content="Fumigadora y Plagas Solís | Control de Plagas en Costa Rica">
+<meta property="og:description" content="Eliminamos plagas de forma rápida y segura. Servicio profesional en todo Costa Rica.">
+<meta property="og:url" content="https://fumigadorayplagassolis.xyz">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root {
+    --verde: #1a5c1a;
+    --verde-claro: #2e8b2e;
+    --amarillo: #f1c40f;
+    --amarillo-oscuro: #d4ac0d;
+    --negro: #0f0f0f;
+    --gris: #1a1a1a;
+    --blanco: #ffffff;
+    --gris-texto: #cccccc;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--negro);
+    color: var(--blanco);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  a { text-decoration: none; color: inherit; }
+  ul { list-style: none; }
+  img { max-width: 100%; display: block; }
+
+  /* HEADER */
+  header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background: rgba(15,15,15,0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    transition: all 0.3s ease;
+  }
+  header.scrolled {
+    background: rgba(15,15,15,0.98);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  }
+  .nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: var(--blanco);
+    letter-spacing: 0.5px;
+  }
+  .logo img {
+    height: 56px;
+    width: auto;
+    border-radius: 12px;
+    background: var(--blanco);
+    padding: 4px;
+    object-fit: contain;
+    border: 2px solid var(--verde-claro);
+    transition: transform 0.3s;
+  }
+  .logo:hover img {
+    transform: scale(1.05);
+  }
+  .nav-menu {
+    display: flex;
+    gap: 32px;
+  }
+  .nav-menu a {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--gris-texto);
+    transition: color 0.3s;
+    position: relative;
+  }
+  .nav-menu a::after {
+    content: '';
+    position: absolute;
+    bottom: -6px; left: 0;
+    width: 0; height: 2px;
+    background: var(--amarillo);
+    transition: width 0.3s;
+  }
+  .nav-menu a:hover {
+    color: var(--blanco);
+  }
+  .nav-menu a:hover::after {
+    width: 100%;
+  }
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    z-index: 1001;
+  }
+  .hamburger span {
+    width: 28px; height: 3px;
+    background: var(--blanco);
+    border-radius: 2px;
+    transition: all 0.3s;
+  }
+  .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
+  .hamburger.active span:nth-child(2) { opacity: 0; }
+  .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(6px,-6px); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 24px 60px;
+    background: linear-gradient(135deg, var(--negro) 0%, var(--gris) 50%, #0a1a0a 100%);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%; left: -50%;
+    width: 200%; height: 200%;
+    background: radial-gradient(circle, rgba(46,139,46,0.08) 0%, transparent 70%);
+    animation: pulse 8s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%,100% { transform: scale(1); opacity: 0.5; }
+    50% { transform: scale(1.1); opacity: 0.8; }
+  }
+  .hero-content { position: relative; z-index: 2; max-width: 800px; }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(241,196,15,0.15);
+    border: 1px solid var(--amarillo);
+    color: var(--amarillo);
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 24px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .hero h1 {
+    font-size: 3.2rem;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, var(--blanco), var(--amarillo));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero p {
+    font-size: 1.25rem;
+    color: var(--gris-texto);
+    margin-bottom: 36px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    color: var(--blanco);
+    padding: 16px 36px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 8px 30px rgba(37,211,102,0.3);
+  }
+  .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(37,211,102,0.4);
+  }
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    color: var(--blanco);
+    padding: 16px 36px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border: 2px solid var(--verde-claro);
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-left: 16px;
+  }
+  .btn-secondary:hover {
+    background: var(--verde-claro);
+    transform: translateY(-3px);
+  }
+  .hero-buttons { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+
+  /* SECTIONS */
+  section { padding: 80px 24px; max-width: 1200px; margin: 0 auto; }
+  .section-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  .section-header h2 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+    color: var(--blanco);
+  }
+  .section-header p {
+    color: var(--gris-texto);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  .section-line {
+    width: 60px; height: 4px;
+    background: linear-gradient(90deg, var(--verde-claro), var(--amarillo));
+    margin: 16px auto 0;
+    border-radius: 2px;
+  }
+
+  /* SERVICIOS */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+  }
+  .service-card {
+    background: linear-gradient(145deg, #1a1a1a, #141414);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 20px;
+    padding: 36px 28px;
+    text-align: center;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--verde-claro), var(--amarillo));
+    transform: scaleX(0);
+    transition: transform 0.4s;
+  }
+  .service-card:hover::before {
+    transform: scaleX(1);
+  }
+  .service-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(46,139,46,0.3);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  }
+  .service-icon {
+    width: 72px; height: 72px;
+    background: linear-gradient(135deg, rgba(46,139,46,0.2), rgba(241,196,15,0.1));
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 2rem;
+    border: 1px solid rgba(46,139,46,0.3);
+    transition: all 0.3s;
+  }
+  .service-card:hover .service-icon {
+    background: linear-gradient(135deg, var(--verde-claro), var(--amarillo));
+    transform: scale(1.1);
+  }
+  .service-card h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--blanco);
+  }
+  .service-card p {
+    font-size: 0.9rem;
+    color: var(--gris-texto);
+    line-height: 1.5;
+  }
+
+  /* SOBRE NOSOTROS */
+  .about {
+    background: linear-gradient(135deg, #0f1a0f, #1a1a1a);
+    border-radius: 24px;
+    padding: 60px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+    border: 1px solid rgba(46,139,46,0.1);
+  }
+  .about-text h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: var(--blanco);
+  }
+  .about-text p {
+    color: var(--gris-texto);
+    margin-bottom: 16px;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+  .about-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+  .stat-item {
+    text-align: center;
+    padding: 24px;
+    background: rgba(255,255,255,0.03);
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.05);
+  }
+  .stat-number {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--amarillo);
+    display: block;
+  }
+  .stat-label {
+    font-size: 0.85rem;
+    color: var(--gris-texto);
+    margin-top: 4px;
+  }
+
+  /* BENEFICIOS */
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+  }
+  .benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 28px;
+    background: linear-gradient(145deg, #1a1a1a, #141414);
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.05);
+    transition: all 0.3s;
+  }
+  .benefit-item:hover {
+    border-color: rgba(46,139,46,0.3);
+    transform: translateY(-4px);
+  }
+  .benefit-icon {
+    width: 48px; height: 48px;
+    min-width: 48px;
+    background: linear-gradient(135deg, var(--verde-claro), var(--amarillo));
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: var(--negro);
+  }
+  .benefit-text h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: var(--blanco);
+  }
+  .benefit-text p {
+    font-size: 0.9rem;
+    color: var(--gris-texto);
+  }
+
+  /* TESTIMONIOS */
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+  }
+  .testimonial-card {
+    background: linear-gradient(145deg, #1a1a1a, #141414);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 20px;
+    padding: 32px;
+    position: relative;
+  }
+  .testimonial-card::before {
+    content: '"';
+    position: absolute;
+    top: 16px; left: 24px;
+    font-size: 4rem;
+    color: var(--verde-claro);
+    opacity: 0.3;
+    font-family: Georgia, serif;
+    line-height: 1;
+  }
+  .testimonial-text {
+    font-size: 1rem;
+    color: var(--gris-texto);
+    line-height: 1.6;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+  }
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .testimonial-avatar {
+    width: 44px; height: 44px;
+    background: linear-gradient(135deg, var(--verde-claro), var(--amarillo));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: var(--negro);
+    font-size: 1rem;
+  }
+  .testimonial-name {
+    font-weight: 700;
+    color: var(--blanco);
+    font-size: 0.95rem;
+  }
+  .testimonial-role {
+    font-size: 0.8rem;
+    color: var(--gris-texto);
+  }
+  .stars {
+    color: var(--amarillo);
+    font-size: 0.85rem;
+    margin-top: 4px;
+  }
+
+  /* CONTACTO */
+  .contact-section {
+    background: linear-gradient(135deg, #0a1a0a, #1a1a1a);
+    border-radius: 24px;
+    padding: 60px;
+    border: 1px solid rgba(46,139,46,0.15);
+    text-align: center;
+  }
+  .contact-section h2 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 16px;
+  }
+  .contact-section p {
+    color: var(--gris-texto);
+    font-size: 1.1rem;
+    margin-bottom: 36px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .contact-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 32px;
+    margin-bottom: 36px;
+  }
+  .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1rem;
+    color: var(--gris-texto);
+  }
+  .contact-item i {
+    width: 44px; height: 44px;
+    background: rgba(46,139,46,0.15);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--verde-claro);
+    font-size: 1.1rem;
+  }
+  .contact-item a:hover { color: var(--amarillo); }
+
+  /* FOOTER */
+  footer {
+    background: #0a0a0a;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding: 40px 24px;
+    text-align: center;
+  }
+  .footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .footer-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+    color: var(--blanco);
+  }
+  .footer-logo img {
+    height: 48px;
+    width: auto;
+    border-radius: 10px;
+    background: var(--blanco);
+    padding: 3px;
+    object-fit: contain;
+  }
+  .footer-domain {
+    color: var(--verde-claro);
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+  }
+  .footer-copy {
+    color: #666;
+    font-size: 0.85rem;
+  }
+
+  /* WHATSAPP FLOAT */
+  .whatsapp-float {
+    position: fixed;
+    bottom: 24px; right: 24px;
+    z-index: 9999;
+    width: 60px; height: 60px;
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: var(--blanco);
+    box-shadow: 0 8px 30px rgba(37,211,102,0.4);
+    transition: all 0.3s;
+    animation: bounce 2s infinite;
+  }
+  .whatsapp-float:hover {
+    transform: scale(1.1) translateY(-4px);
+    box-shadow: 0 12px 40px rgba(37,211,102,0.6);
+  }
+  @keyframes bounce {
+    0%,20%,50%,80%,100% { transform: translateY(0); }
+    40% { transform: translateY(-10px); }
+    60% { transform: translateY(-5px); }
+  }
+
+  /* BACK TO TOP */
+  .back-to-top {
+    position: fixed;
+    bottom: 100px; right: 24px;
+    z-index: 9998;
+    width: 44px; height: 44px;
+    background: var(--verde-claro);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--blanco);
+    font-size: 1rem;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s;
+    border: none;
+  }
+  .back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+  }
+  .back-to-top:hover {
+    background: var(--amarillo);
+    color: var(--negro);
+  }
+
+  /* ANIMACIONES SCROLL */
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+  }
+  .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .nav-menu {
+      position: fixed;
+      top: 80px; right: -100%;
+      width: 100%; height: calc(100vh - 80px);
+      background: var(--negro);
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      transition: right 0.4s ease;
+    }
+    .nav-menu.active { right: 0; }
+    .hamburger { display: flex; }
+    .hero h1 { font-size: 2.2rem; }
+    .hero p { font-size: 1rem; }
+    .btn-secondary { margin-left: 0; }
+    .about { grid-template-columns: 1fr; padding: 36px; }
+    .about-stats { grid-template-columns: 1fr; }
+    .contact-section { padding: 36px 24px; }
+    .contact-info { flex-direction: column; gap: 16px; }
+    section { padding: 60px 20px; }
+    .nav-container { height: 70px; }
+    .logo img { height: 48px; }
+    .hero { padding-top: 100px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="header">
+  <div class="nav-container">
+    <a href="#" class="logo">
+      <img src="logo.png" alt="Fumigadora y Plagas Solís">
+      <span>Fumigadora Solís</span>
+    </a>
+    <nav>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#inicio" onclick="closeMenu()">Inicio</a></li>
+        <li><a href="#servicios" onclick="closeMenu()">Servicios</a></li>
+        <li><a href="#nosotros" onclick="closeMenu()">Sobre Nosotros</a></li>
+        <li><a href="#contacto" onclick="closeMenu()">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <div class="hero-badge">✅ Servicio Profesional en Costa Rica</div>
+    <h1>Eliminamos plagas de forma rápida y segura</h1>
+    <p>Soluciones efectivas de fumigación para hogares, negocios e industrias. Productos seguros, resultados garantizados y atención inmediata en todo el territorio nacional.</p>
+    <div class="hero-buttons">
+      <a href="https://wa.me/50672865332?text=Hola%20estoy%20interesado%20en%20sus%20servicios%20de%20fumigaci%C3%B3n" class="btn-primary" target="_blank">
+        <i class="fab fa-whatsapp"></i> Contáctanos por WhatsApp
+      </a>
+      <a href="#servicios" class="btn-secondary">
+        <i class="fas fa-list"></i> Ver Servicios
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <div class="section-header reveal">
+    <h2>Nuestros Servicios</h2>
+    <p>Especialistas en control y eliminación de todo tipo de plagas</p>
+    <div class="section-line"></div>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon">🪳</div>
+      <h3>Fumigación de Cucarachas</h3>
+      <p>Eliminación total de cucarachas alemanas, americanas y orientales. Tratamiento profundo en cocinas, baños y áreas húmedas.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">🐜</div>
+      <h3>Control de Termitas</h3>
+      <p>Protección estructural para su hogar o negocio. Detección y eliminación de colonias de termitas subterráneas y de madera seca.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">🕷️</div>
+      <h3>Eliminación de Ácaros</h3>
+      <p>Tratamiento especializado para colchones, tapicería y ambientes. Ideal para alergias y problemas respiratorios.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">🐜</div>
+      <h3>Control de Hormigas</h3>
+      <p>Manejo integral de hormigas arrieras, de fuego, faraón y carpinteras. Barreras químicas y cebo estratégico.</p>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">🐀</div>
+      <h3>Control de Ratas y Roedores</h3>
+      <p>Captura, exclusion y monitoreo de roedores. Sellado de puntos de entrada y estaciones de cebo seguras.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE NOSOTROS -->
+<section id="nosotros">
+  <div class="about reveal">
+    <div class="about-text">
+      <h2>Sobre Nosotros</h2>
+      <p><strong>Fumigadora y Plagas Solís</strong> es una empresa costarricense dedicada al control integral de plagas. Nacimos con el compromiso de proteger hogares, familias y negocios contra insectos y roedores que ponen en riesgo la salud y la tranquilidad.</p>
+      <p>Contamos con técnicos certificados, productos de última generación y protocolos seguros para el medio ambiente. Atendemos todo Costa Rica con respuesta rápida y resultados que duran.</p>
+      <p>Nuestra misión es simple: <strong>eliminar su problema de plagas para siempre</strong>, con honestidad, puntualidad y precios justos.</p>
+    </div>
+    <div class="about-stats">
+      <div class="stat-item reveal">
+        <span class="stat-number">500+</span>
+        <span class="stat-label">Clientes Satisfechos</span>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-number">5</span>
+        <span class="stat-label">Años de Experiencia</span>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-number">100%</span>
+        <span class="stat-label">Garantía de Servicio</span>
+      </div>
+      <div class="stat-item reveal">
+        <span class="stat-number">24/7</span>
+        <span class="stat-label">Atención de Emergencias</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section>
+  <div class="section-header reveal">
+    <h2>¿Por qué elegirnos?</h2>
+    <p>Comprometidos con la calidad y su tranquilidad</p>
+    <div class="section-line"></div>
+  </div>
+  <div class="benefits-grid">
+    <div class="benefit-item reveal">
+      <div class="benefit-icon"><i class="fas fa-bolt"></i></div>
+      <div class="benefit-text">
+        <h4>Atención Rápida</h4>
+        <p>Respondemos en menos de 2 horas. Servicio de emergencia disponible 24/7.</p>
+      </div>
+    </div>
+    <div class="benefit-item reveal">
+      <div class="benefit-icon"><i class="fas fa-shield-alt"></i></div>
+      <div class="benefit-text">
+        <h4>Productos Seguros</h4>
+        <p>Utilizamos químicos certificados, seguros para niños, mascotas y el medio ambiente.</p>
+      </div>
+    </div>
+    <div class="benefit-item reveal">
+      <div class="benefit-icon"><i class="fas fa-check-circle"></i></div>
+      <div class="benefit-text">
+        <h4>Resultados Garantizados</h4>
+        <p>Si la plaga regresa dentro del período de garantía, re-tratamos sin costo adicional.</p>
+      </div>
+    </div>
+    <div class="benefit-item reveal">
+      <div class="benefit-icon"><i class="fas fa-home"></i></div>
+      <div class="benefit-text">
+        <h4>Servicio a Domicilio</h4>
+        <p>Nos trasladamos a su hogar, oficina o industria en cualquier parte de Costa Rica.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section>
+  <div class="section-header reveal">
+    <h2>Lo que dicen nuestros clientes</h2>
+    <p>Experiencias reales de personas que confiaron en nosotros</p>
+    <div class="section-line"></div>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card reveal">
+      <p class="testimonial-text">Excelente servicio. Tenía una invasión de cucarachas en la cocina y en una sola visita desaparecieron por completo. Muy profesionales y puntuales.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">M</div>
+        <div>
+          <div class="testimonial-name">María González</div>
+          <div class="testimonial-role">San José, Costa Rica</div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <p class="testimonial-text">Contraté el servicio para mi restaurante y cumplieron con todas las normativas de salud. Recomendados al 100% para negocios.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">C</div>
+        <div>
+          <div class="testimonial-name">Carlos Ramírez</div>
+          <div class="testimonial-role">Heredia, Costa Rica</div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <p class="testimonial-text">Problema grave de termitas en la casa de mi madre. Solís lo resolvió en dos sesiones y nos dieron garantía por un año. Muy agradecidos.</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar">A</div>
+        <div>
+          <div class="testimonial-name">Ana Lucía Vargas</div>
+          <div class="testimonial-role">Cartago, Costa Rica</div>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="contact-section reveal">
+    <h2>Contáctanos Hoy</h2>
+    <p>Estamos listos para resolver su problema de plagas. Llámenos o escríbanos por WhatsApp.</p>
+    <div class="contact-info">
+      <div class="contact-item">
+        <i class="fas fa-phone"></i>
+        <a href="tel:+50672865332">+506 7286 5332</a>
+      </div>
+      <div class="contact-item">
+        <i class="fab fa-whatsapp"></i>
+        <a href="https://wa.me/50672865332?text=Hola%20estoy%20interesado%20en%20sus%20servicios%20de%20fumigaci%C3%B3n" target="_blank">WhatsApp Directo</a>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-globe"></i>
+        <span>fumigadorayplagassolis.xyz</span>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Costa Rica</span>
+      </div>
+    </div>
+    <a href="https://wa.me/50672865332?text=Hola%20estoy%20interesado%20en%20sus%20servicios%20de%20fumigaci%C3%B3n" class="btn-primary" target="_blank">
+      <i class="fab fa-whatsapp"></i> Escribir por WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-content">
+    <div class="footer-logo">
+      <img src="logo.png" alt="Fumigadora y Plagas Solís">
+      <span>Fumigadora y Plagas Solís</span>
+    </div>
+    <div class="footer-domain">fumigadorayplagassolis.xyz</div>
+    <div class="footer-copy">© 2026 Fumigadora y Plagas Solís. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/50672865332?text=Hola%20estoy%20interesado%20en%20sus%20servicios%20de%20fumigaci%C3%B3n" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" onclick="scrollToTop()" aria-label="Volver arriba">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<script>
+  // Menu mobile
+  const hamburger = document.getElementById('hamburger');
+  const navMenu = document.getElementById('navMenu');
+  function toggleMenu() {
+    hamburger.classList.toggle('active');
+    navMenu.classList.toggle('active');
+  }
+  function closeMenu() {
+    hamburger.classList.remove('active');
+    navMenu.classList.remove('active');
+  }
+
+  // Header scroll effect
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      header.classList.add('scrolled');
+    } else {
+      header.classList.remove('scrolled');
+    }
+  });
+
+  // Back to top
+  const backToTop = document.getElementById('backToTop');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 500) {
+      backToTop.classList.add('visible');
+    } else {
+      backToTop.classList.remove('visible');
+    }
+  });
+  function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // Scroll reveal animations
+  const revealElements = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('active');
+      }
+    });
+  }, { threshold: 0.1 });
+  revealElements.forEach(el => revealObserver.observe(el));
+</script>
+
+</body>
+</html>
